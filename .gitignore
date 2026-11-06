@@ -1,0 +1,10 @@
+node_modules/
+.npm-cache/
+.chrome-profile/
+.preview-test/
+.tools/
+dist/
+*.log
+server/data/*.json
+!server/data/.gitkeep
+.DS_Store
