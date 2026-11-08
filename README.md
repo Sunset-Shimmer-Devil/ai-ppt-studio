@@ -27,6 +27,10 @@ SlideCraft 是一个 **AI 原生网页 PPT 生成器**：输入主题与受众�
 
 环境要求：Node.js ≥ 22（开发使用 Node 24），npm ≥ 10。
 
+**最简单：双击项目里的 `start.command`。** 它会检查并启动 API 与前端，然后自动打开浏览器。关闭终端窗口不会停止服务；需要停止时双击 `stop.command`。
+
+也可以手动启动：
+
 ```bash
 cd ai-ppt-studio
 npm install
@@ -66,6 +70,16 @@ cp .env.example .env
 ```
 
 API Key 仅保存在服务端 `server/data/settings.json`，接口只返回 `hasKey: true/false`。
+
+## 打不开网站时
+
+页面报「无法连接 / 拒绝了我们的连接请求」，通常是开发服务器被关闭了（例如电脑重启、终端窗口关闭或 DSH 会话结束）：
+
+1. 双击项目根目录的 **`start.command`**，等待终端显示「前端已就绪」。
+2. 再打开 <http://127.0.0.1:5178>。
+3. 若仍失败，查看 `.runtime/api.log` 与 `.runtime/web.log`；也可以执行 `stop.command` 后重新 `start.command`。
+
+`start.command` 会复用已在运行的端口，不会重复启动。
 
 ## 使用流程
 
