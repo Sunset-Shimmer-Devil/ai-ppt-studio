@@ -188,3 +188,7 @@ node scripts/mock-ai.mjs
 ---
 
 Made with care · SlideCraft Studio
+
+## 许可
+
+MIT（见 [LICENSE](LICENSE)）。

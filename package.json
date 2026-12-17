@@ -2,6 +2,7 @@
   "name": "slidecraft",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "SlideCraft — AI 原生网页演示文稿生成器",
   "type": "module",
   "scripts": {
