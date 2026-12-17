@@ -10,3 +10,9 @@ server/data/*.json
 .DS_Store
 
 .runtime/
+.env
+.env.*
+!.env.example
+credentials.json
+*.pem
+*.key
